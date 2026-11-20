@@ -82,7 +82,7 @@ In this file, you register all clothing elements with the `clothing` directory a
 > #### textures
 > The `textures` field is an array containing json objects:
 > * `id` - the texture id defined in the model file
-> * `location` - the texture location: `<namespace>:textures/clothing/<texture>.png`
+> * `location` - the texture location: `<namespace>:textures/clothing/<texture>.png` (use `$player_skin` to use the playerskin)
 > * `width` - the texture pixel width
 > * `height` - the texture pixel height
 > * `debug` - **optional** - a debug texture with the same format as above, this texture is used when the option `debug` is enabled.
