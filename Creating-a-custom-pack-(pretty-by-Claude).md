@@ -81,7 +81,7 @@ This file registers all clothing elements, referencing them relative to the `clo
 | Key | Description |
 |---|---|
 | `id` | The texture ID referenced in the model file. |
-| `location` | Texture path: `<namespace>:textures/clothing/<texture>.png` |
+| `location` | Texture path: `<namespace>:textures/clothing/<texture>.png` or `$player_skin` to use the player's skin |
 | `width` | Texture width in pixels. |
 | `height` | Texture height in pixels. |
 | `debug` *(optional)* | A debug texture in the same format as `location`, used when the debug option is enabled. |
