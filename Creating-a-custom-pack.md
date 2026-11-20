@@ -1,5 +1,5 @@
 # Creating a custom pack
-This is a full documentation of the custom pack format. This example creates the [testPackV1](https://github.com/tsgscraft/AdvancedClothing/tree/master/testPackV1), but with a different namespace. Instead of `advancedclothing`, this uses `tutorial` to make it clear, what is mod and what is your pack. When an element is not loaded correctly or not loaded at all, try looking in to the game logs and look for `Failed to load...` and read the message after.
+This is a full documentation of the custom pack format. This example creates the [testPackV1](https://github.com/tsgscraft/AdvancedPlayerClothingMultiloader/tree/master/testPackV1), but with a different namespace. Instead of `advancedplayerclothing`, this uses `tutorial` to make it clear, what is mod and what is your pack. When an element is not loaded correctly or not loaded at all, try looking in to the game logs and look for `Failed to load...` and read the message after.
 
 ### Requirements
 You need knowledge of json, [resourcepack creation](https://minecraft.wiki/w/Resource_pack) and the tools for that.
@@ -74,7 +74,7 @@ In this file, you register all clothing elements with the `clothing` directory a
 > The `name` field contains the translation string for easy localization.
 
 > #### type
-> The `type` field contains the clothing type, here `tutorial:dress` it can be anything the follows that format `<namespace>:<type>`. It also requires localization, the format is always `advancedclothing.type.<namespace>.<type>`.
+> The `type` field contains the clothing type, here `tutorial:dress` it can be anything the follows that format `<namespace>:<type>`. It also requires localization, the format is always `advancedplayerclothing.type.<namespace>.<type>`.
 
 > #### model / slim_model
 > The `model` and `slim_model` fields contain the different model locations `<namespace>:models/clothing/<model_file>.json` for each player model respectively. (e.g. Steve model and Alex(slim) model, usefull for gloves, shirts or similar) You can leave one out and the other will applied on both slim and non slim players.
